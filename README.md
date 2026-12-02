@@ -18,5 +18,4 @@ Développeur full stack — Angular, Java / Spring Boot, TypeScript.
 
 <img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" />
 
-<img width="49%" src="https://streak-stats.demolab.com?user=Maxenceboo&theme=tokyonight&hide_border=true&locale=fr" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Maxenceboo&theme=tokyonight&utcOffset=1" />
+<p><img width="49%" src="https://streak-stats.demolab.com?user=Maxenceboo&theme=tokyonight&hide_border=true&locale=fr" /><img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Maxenceboo&theme=tokyonight&utcOffset=1" /></p>
